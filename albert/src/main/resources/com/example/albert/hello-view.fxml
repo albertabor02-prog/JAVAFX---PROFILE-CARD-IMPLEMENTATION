@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.albert.HelloController"
+      alignment="CENTER" spacing="15"
+      style="-fx-background-color: linear-gradient(to bottom right, #f7f8fa, #e9edf1);
+             -fx-padding: 30; -fx-background-radius: 20;">
+
+    <StackPane style="-fx-background-radius: 20;
+                      -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 5);
+                      -fx-padding: 10;">
+        <ImageView fx:id="profileImage" fitWidth="200" fitHeight="200" preserveRatio="true"
+                   style="-fx-background-radius: 20;"/>
+    </StackPane>
+
+    <Label fx:id="nameLabel" text="Bae Suzy"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="descLabel"
+           text="Bae Suzy is a South Korean actress and singer..."
+           wrapText="true" style="-fx-text-fill: #555; -fx-font-size: 12px; -fx-alignment: center;"/>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="❤️ 1M  👁  1.5M" style="-fx-text-fill: #666;"/>
+        <Button fx:id="followButton" text="Follow"
+                style="-fx-background-color: #000; -fx-text-fill: white; -fx-background-radius: 15;"/>
+    </HBox>
+
+    <Button text="Change Image" onAction="#onChangeImageClick"
+            style="-fx-background-color: #2f6fed; -fx-text-fill: white;
+                   -fx-background-radius: 20; -fx-padding: 6 20;"/>
+</VBox>
